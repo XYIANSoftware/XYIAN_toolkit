@@ -3,9 +3,9 @@
   "displayName": "React Essential Extensions from XYIAN Software",
   "publisher": "XYIAN",
   "description": "Pack is made for XYIAN developers and because of this is quite universal with added extensions for react and typescript coding",
-  "version": "0.1.21",
+  "version": "0.2.0",
   "engines": {
-    "vscode": "^1.6.0"
+    "vscode": "^1.95.0"
   },
   "repository": {
     "url": "https://github.com/XYIANSoftware/XYIAN_toolkit"
@@ -38,16 +38,12 @@
     "rioj7.vscode-remove-comments",
     "christian-kohler.path-intellisense",
     "dzhavat.bracket-pair-toggler",
-    "cobaltblu27.rainbow-highlighter",
     "mxsdev.typescript-explorer",
-    "pnp.polacode",
     "nrwl.angular-console",
     "rvest.vs-code-prettier-eslint",
     "mattpocock.ts-error-translator",
-    "jvitor83.typings-autoinstaller",
     "rbuckton.tsserver-live-reload",
     "aaron-bond.better-comments",
-    "steoates.autoimport",
     "crystal-spider.jsdoc-generator",
     "naumovs.color-highlight",
     "usernamehw.remove-empty-lines",
